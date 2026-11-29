@@ -17,7 +17,7 @@ jobs:
       - name: Printa valor
         env:
           DIA_MES: 10
-        run: echo "Estou no ambiente ${{ vars.ambiente }} e hoje é dia ${{ env.DIA_MES }}, ${{ env.DIA_DA_SEMANA }} e estou no treinamento ${{ env.NOME_DO_CURSO }}" # print das variaveis declaradas nesse env do github
+        run: echo "Estou no ambiente ${{ vars.ambiente }} e hoje é dia ${{ env.DIA_MES }}, ${{ env.DIA_DA_SEMANA }} e estou no treinamento ${{ env.NOME_DO_CURSO }}" # print das variaveis declaradas nesse environment do github
 
   valida-ambiente-stg:
     env:
@@ -29,4 +29,4 @@ jobs:
       - name: Printa valor
         env:
           DIA_MES: 20
-        run: echo "Estou no ambiente ${{ vars.ambiente }} e hoje é dia ${{ env.DIA_MES }}, ${{ env.DIA_DA_SEMANA }} e estou no treinamento ${{ env.NOME_DO_CURSO }}"  # print das variaveis declaradas nesse env do github
+        run: echo "Estou no ambiente ${{ vars.ambiente }} e hoje é dia ${{ env.DIA_MES }}, ${{ env.DIA_DA_SEMANA }} e estou no treinamento ${{ env.NOME_DO_CURSO }}"  # print das variaveis declaradas nesse environment do github
