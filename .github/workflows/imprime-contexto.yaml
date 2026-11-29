@@ -1,11 +1,13 @@
-name: Imprime Contexto
+name: Mostra Valores
 
 on:
   workflow_dispatch:
 
 jobs:
-  imprime-contexto:
+  mostra-valores:
     runs-on: ubuntu-latest
     steps:
-      - name: Imprime contexto github completo
-        run: echo '${{ toJSON(github) }}'
+      - name: Exibe proprietário e SHA
+        run: |
+          echo "Proprietário do repositório: ${{ github.repository_owner }}"
+          echo "SHA do commit: ${{ github.sha }}"
