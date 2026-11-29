@@ -9,15 +9,15 @@ env:
 jobs:
   valida-ambiente-prd:
     env:
-      DIA_DA_SEMANA: sabado
-    if: github.ref_name == 'main'
+      DIA_DA_SEMANA: sabado       # aqui o ref_name pega a partir do contexto do github
+    if: github.ref_name == 'main'  
     runs-on: ubuntu-latest
-    environment: production
+    environment: production        # aqui é o nome do environment que foi declarado no gihub
     steps:
       - name: Printa valor
         env:
           DIA_MES: 10
-        run: echo "Estou no ambiente ${{ vars.ambiente }} e hoje é dia ${{ env.DIA_MES }}, ${{ env.DIA_DA_SEMANA }} e estou no treinamento ${{ env.NOME_DO_CURSO }}"
+        run: echo "Estou no ambiente ${{ vars.ambiente }} e hoje é dia ${{ env.DIA_MES }}, ${{ env.DIA_DA_SEMANA }} e estou no treinamento ${{ env.NOME_DO_CURSO }}" # print das variaveis declaradas nesse env do github
 
   valida-ambiente-stg:
     env:
@@ -29,4 +29,4 @@ jobs:
       - name: Printa valor
         env:
           DIA_MES: 20
-        run: echo "Estou no ambiente ${{ vars.ambiente }} e hoje é dia ${{ env.DIA_MES }}, ${{ env.DIA_DA_SEMANA }} e estou no treinamento ${{ env.NOME_DO_CURSO }}"
+        run: echo "Estou no ambiente ${{ vars.ambiente }} e hoje é dia ${{ env.DIA_MES }}, ${{ env.DIA_DA_SEMANA }} e estou no treinamento ${{ env.NOME_DO_CURSO }}"  # print das variaveis declaradas nesse env do github
