@@ -1,0 +1,11 @@
+name: Imprime Contexto
+
+on:
+  workflow_dispatch:
+
+jobs:
+  imprime-contexto:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Imprime contexto github completo
+        run: echo '${{ toJSON(github) }}'
