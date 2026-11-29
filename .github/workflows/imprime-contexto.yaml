@@ -1,0 +1,16 @@
+name: Mostra Valores
+
+on:
+  workflow_dispatch:
+
+jobs:
+  mostra-valores:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Exibe proprietário e SHA
+        env:
+          OWNER: ${{ github.repository_owner }}
+          SHA_COMMIT: ${{ github.sha }}
+        run: |
+          echo "Proprietário do repositório: $OWNER"
+          echo "SHA do commit: $SHA_COMMIT"
