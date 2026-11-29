@@ -8,9 +8,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - env:
-        OWNER: ${{ github.repository_owner }}
-        SHA_COMMIT: ${{ github.sha }}
+          OWNER: ${{ github.repository_owner }}
+          SHA_COMMIT: ${{ github.sha }}
       - name: Exibe proprietário e SHA
         run: |
-          echo "Proprietário do repositório: ${{OWNER}} "
-          echo "SHA do commit: ${{SHA_COMMIT}}"
+          echo "Proprietário do repositório: $OWNER"
+          echo "SHA do commit: $SHA_COMMIT"
